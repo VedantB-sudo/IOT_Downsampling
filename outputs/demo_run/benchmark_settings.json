@@ -1,0 +1,43 @@
+{
+  "subjects": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "channels": [
+    "hand_acc_x",
+    "hand_gyro_x",
+    "hand_mag_x"
+  ],
+  "protocol_only": false,
+  "window_samples": 1000,
+  "min_samples": 256,
+  "reductions": [
+    50,
+    60,
+    70,
+    80
+  ],
+  "window": 48,
+  "chunk": 256,
+  "hp_alpha": 0.1,
+  "pe_weight": 0.5,
+  "repeats": 1,
+  "methods": [
+    "uniform",
+    "std_dev",
+    "hp_pe",
+    "hp_energy",
+    "hybrid",
+    "spaced_hybrid"
+  ],
+  "reconstruction": "Linear interpolation by sample index",
+  "event_definition": "P95/P99 exact-index high-change retention",
+  "network_tested": false
+}
